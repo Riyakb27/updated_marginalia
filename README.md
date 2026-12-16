@@ -23,5 +23,5 @@ streamlit run app.py
 1. Add files, images or links in the sidebar and click Add to library.
 2. Choose a provider, enter your free API key and select a model.
 3. Ask questions in the Ask tab, or open Create to generate images.
-"@ | Set-Content README.md
+"@ 
 ```
